@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Legal Template KPI Policy</title>
+  <style>
+    :root {
+      --bg: #fffaf5;
+      --card: #ffffff;
+      --ink: #2f3747;
+      --muted: #697386;
+      --line: #e7e0d8;
+      --mint: #dff3e6;
+      --blue: #e2f0fb;
+      --peach: #ffe8d6;
+      --lav: #eee8ff;
+      --rose: #ffe4e8;
+      --gold: #fff3c4;
+      --green: #1f7a4d;
+      --red: #a83b3b;
+      --shadow: 0 12px 28px rgba(45, 55, 72, 0.08);
+      --radius: 20px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: linear-gradient(180deg, #fffaf5 0%, #f9fbff 100%);
+      color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.55;
+    }
+
+    .page {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 32px 18px 56px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #dff3e6, #e2f0fb 48%, #eee8ff);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      padding: 32px;
+      box-shadow: var(--shadow);
+      margin-bottom: 22px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      padding: 6px 12px;
+      background: rgba(255,255,255,.75);
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+      letter-spacing: .02em;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 34px;
+      letter-spacing: -0.03em;
+      line-height: 1.12;
+    }
+
+    .subtitle {
+      margin: 14px 0 0;
+      max-width: 800px;
+      color: #465366;
+      font-size: 16px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 22px;
+    }
+
+    .metric {
+      background: rgba(255,255,255,.78);
+      border: 1px solid rgba(255,255,255,.9);
+      border-radius: 18px;
+      padding: 16px;
+    }
+
+    .metric b {
+      display: block;
+      font-size: 22px;
+      margin-bottom: 4px;
+    }
+
+    .metric span {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .section {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 24px;
+      margin: 16px 0;
+      box-shadow: var(--shadow);
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: 22px;
+      letter-spacing: -0.02em;
+    }
+
+    h3 {
+      margin: 18px 0 8px;
+      font-size: 17px;
+    }
+
+    p { margin: 8px 0; }
+
+    .formula {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      background: #f8fbff;
+      border: 1px dashed #b7cde4;
+      padding: 18px;
+      border-radius: 16px;
+      font-size: 22px;
+      font-weight: 800;
+      margin: 12px 0 6px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: #fff;
+      border: 1px solid var(--line);
+      font-weight: 700;
+      font-size: 14px;
+      white-space: nowrap;
+    }
+
+    .pill.green { background: var(--mint); color: #17613d; }
+    .pill.blue { background: var(--blue); color: #285f87; }
+    .pill.red { background: var(--rose); color: #8d2f3d; }
+    .pill.gold { background: var(--gold); color: #7b5a00; }
+    .pill.lav { background: var(--lav); color: #59448f; }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .weight-card {
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 16px;
+      background: #fff;
+      min-height: 184px;
+    }
+
+    .weight-no {
+      width: 42px;
+      height: 42px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      font-size: 20px;
+      font-weight: 800;
+      margin-bottom: 10px;
+      background: var(--blue);
+    }
+
+    .weight-card:nth-child(1) .weight-no { background: #f2f4f7; }
+    .weight-card:nth-child(2) .weight-no { background: var(--mint); }
+    .weight-card:nth-child(3) .weight-no { background: var(--blue); }
+    .weight-card:nth-child(4) .weight-no { background: var(--peach); }
+    .weight-card:nth-child(5) .weight-no { background: var(--lav); }
+
+    .weight-card h3 {
+      margin: 0 0 8px;
+      font-size: 15px;
+    }
+
+    .weight-card p {
+      color: var(--muted);
+      font-size: 13px;
+      margin: 0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      overflow: hidden;
+      border-radius: 14px;
+      margin-top: 12px;
+      font-size: 14px;
+    }
+
+    th, td {
+      border-bottom: 1px solid #edf0f4;
+      padding: 12px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: #f6f8fb;
+      color: #4a5568;
+      font-size: 13px;
+    }
+
+    tr:last-child td { border-bottom: none; }
+
+    .flow {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 14px;
+    }
+
+    .flow-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-top: 14px;
+    }
+
+    .flow-card {
+      border-radius: 18px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      background: #fff;
+      position: relative;
+    }
+
+    .flow-card.major { background: var(--mint); }
+    .flow-card.minor { background: #f7f7f7; }
+    .flow-card.usage { background: var(--blue); }
+    .flow-card.source { background: var(--gold); }
+    .flow-card.link { background: var(--lav); }
+
+    .flow-card h3 {
+      margin-top: 0;
+    }
+
+    .step-no {
+      display: inline-grid;
+      place-items: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 10px;
+      background: rgba(255,255,255,.7);
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .arrow {
+      text-align: center;
+      color: var(--muted);
+      font-weight: 800;
+      font-size: 20px;
+      margin: 4px 0;
+    }
+
+    .no {
+      color: var(--red);
+      font-weight: 800;
+    }
+
+    .yes {
+      color: var(--green);
+      font-weight: 800;
+    }
+
+    .note {
+      background: #fff8e6;
+      border-left: 5px solid #eab308;
+      padding: 14px 16px;
+      border-radius: 12px;
+      margin-top: 12px;
+      color: #5f4b14;
+    }
+
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+
+    .example {
+      background: linear-gradient(135deg, #fff, #f7fbff);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 18px;
+      margin-top: 12px;
+    }
+
+    .logic-box {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr auto 1fr;
+      align-items: stretch;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .logic-item {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 16px;
+    }
+
+    .logic-arrow {
+      align-self: center;
+      color: var(--muted);
+      font-size: 24px;
+      font-weight: 900;
+    }
+
+    .mini {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .footer {
+      color: var(--muted);
+      font-size: 12px;
+      text-align: center;
+      margin-top: 28px;
+    }
+
+    @media (max-width: 920px) {
+      .grid-3, .cards, .flow, .flow-4, .logic-box { grid-template-columns: 1fr; }
+      .logic-arrow { transform: rotate(90deg); text-align: center; }
+      h1 { font-size: 28px; }
+      .formula { font-size: 18px; }
+      .section, .hero { padding: 20px; }
+      table { font-size: 13px; }
+    }
+
+    @media print {
+      body { background: #fff; }
+      .section, .hero { box-shadow: none; break-inside: avoid; }
+      .page { padding: 0; }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="page">
+    <section class="hero">
+      <span class="eyebrow">LEGAL TEAM · KPI TEMPLATE POLICY</span>
+      <h1> KPI Legal Template Framework</h1>
+      <p class="subtitle">
+        Update: Quý 2.2026.
+      </p>
+
+      <div class="grid-3">
+        <div class="metric">
+          <b>1 công thức</b>
+          <span>Weight × Usage − Penalty</span>
+        </div>
+        <div class="metric">
+          <b>Confluence</b>
+          <span>Nơi ghi nhận template chính thức</span>
+        </div>
+        <div class="metric">
+          <b>Jira link</b>
+          <span>Nơi phát sinh usage để tính điểm</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>1. Công thức tính KPI</h2>
+      <div class="formula">
+        <span>KPI Score</span>
+        <span>=</span>
+        <span class="pill green">Weight</span>
+        <span>×</span>
+        <span class="pill blue">Usage Count</span>
+        <span>−</span>
+        <span class="pill red">Quality Penalty</span>
+      </div>
+      <p>
+        Công thức này áp dụng cho template đã được cập nhật vào <b>Template Library trên Legal Confluence</b> và được sử dụng thực tế thông qua Legal Jira -Linked Issue.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>2. Template được ghi nhận KPI khi nào?</h2>
+      <p>
+        Template được xem là đủ điều kiện tính KPI khi bản template mới hoặc bản update mới đã được cập nhật vào <b>Template Library trên Legal Confluence</b>. Đây là điểm ghi nhận chính thức rằng template đã được chấp nhận để chính thức sử dụng.
+      </p>
+
+      <div class="logic-box">
+        <div class="logic-item">
+          <span class="pill gold">Bước 1</span>
+          <h3>Support Card</h3>
+          <p>Business hoặc Legal tạo card support để yêu cầu tạo/cập nhật template.</p>
+          <p class="mini">Đây là card ghi nhận công việc của Owner.</p>
+        </div>
+        <div class="logic-arrow">→</div>
+        <div class="logic-item">
+          <span class="pill green">Bước 2</span>
+          <h3>Legal Confluence</h3>
+          <p>Template được cập nhật vào Template Library trên Legal Confluence.</p>
+          <p class="mini">Từ thời điểm này, template đủ điều kiện tính Weight.</p>
+        </div>
+        <div class="logic-arrow">→</div>
+        <div class="logic-item">
+          <span class="pill blue">Bước 3</span>
+          <h3>Jira Linked Issue</h3>
+          <p>Issue type <b>Locked template</b> hoặc <b>C-Contract template</b> link về Support Card đó.</p>
+          <p class="mini">Các issue được link sẽ tạo Usage Count cho Owner của Support Card.</p>
+        </div>
+      </div>
+
+      <div class="note">
+        <b>Cách hiểu đơn giản:</b>
+        Confluence là nơi xác nhận template đã được ghi nhận vào thư viện. Jira là nơi đếm số lần template được dùng. Owner được credit theo Support Card tạo/cập nhật template.
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>3. Usage xuất hiện ở đâu và được count như thế nào?</h2>
+      <div class="flow">
+        <div class="flow-card source">
+          <div class="step-no">1</div>
+          <h3>Card Support Template</h3>
+          <p>Card tạo/cập nhật template thể hiện Owner của template.</p>
+          <p class="mini">Ví dụ: card support tạo SaaS template.</p>
+        </div>
+
+        <div class="flow-card link">
+          <div class="step-no">2</div>
+          <h3>Issue sử dụng template</h3>
+          <p>Issue type <b>Locked template</b> hoặc <b>C-Contract template</b> được tạo khi có hợp đồng dùng template.</p>
+          <p class="mini">Issue này phải link tới card support template.</p>
+        </div>
+
+        <div class="flow-card usage">
+          <div class="step-no">3</div>
+          <h3>Count Usage</h3>
+          <p>Mỗi issue hợp lệ được link tới card support = <b>01 Usage</b> cho Owner của card support đó.</p>
+          <p class="mini">Cuối quý trích xuất Jira để tính điểm.</p>
+        </div>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Tình huống trên Jira</th>
+            <th>Có count Usage?</th>
+            <th>Credit cho ai?</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Issue type <b>Locked template</b> link tới card Support tạo template.</td>
+            <td><span class="yes">Có</span></td>
+            <td>Owner của card Support.</td>
+          </tr>
+          <tr>
+            <td>Issue type <b>C-Contract template</b> link tới card Support tạo/cập nhật template.</td>
+            <td><span class="yes">Có</span></td>
+            <td>Owner của card Support.</td>
+          </tr>
+          <tr>
+            <td>Issue hợp đồng không link tới card Support template.</td>
+            <td><span class="no">Không / cần bổ sung link</span></td>
+            <td>Chưa đủ cơ sở để credit.</td>
+          </tr>
+          <tr>
+            <td>Draft, test, file mở ra xem nhưng không phát sinh issue sử dụng template.</td>
+            <td><span class="no">Không</span></td>
+            <td>Không ghi nhận.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="example">
+        <h3>Ví dụ dễ hiểu</h3>
+        <p><b>Card Support A</b>: Member X tạo/update Agency Agreement và cập nhật bản mới lên Legal Confluence.</p>
+        <p>Trong quý có 8 Jira issue loại <b>Locked template</b> hoặc <b>C-Contract template</b> link tới Card Support A.</p>
+        <p>Nếu Agency Agreement có Weight 5, KPI của Member X = <b>5 × 8 = 40 điểm</b>.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>4. Bảng Weight</h2>
+      <div class="cards">
+        <div class="weight-card">
+          <div class="weight-no">1</div>
+          <h3>General</h3>
+          <p>Văn bản hành chính, công văn, biểu mẫu đơn giản, biên bản thanh lý cơ bản.</p>
+        </div>
+        <div class="weight-card">
+          <div class="weight-no">2</div>
+          <h3>Internal</h3>
+          <p>Văn bản nội bộ, NDA, MOU đơn giản, ủy quyền nội bộ, biểu mẫu HR.</p>
+        </div>
+        <div class="weight-card">
+          <div class="weight-no">3</div>
+          <h3>Commercial Basic</h3>
+          <p>Hợp đồng thương mại cơ bản: mua bán, thuê văn phòng, dịch vụ tiêu chuẩn.</p>
+        </div>
+        <div class="weight-card">
+          <div class="weight-no">4</div>
+          <h3>Specialized</h3>
+          <p>Hợp đồng chuyên biệt, rủi ro cao: marketing, KOC/KOL, tài trợ, phân phối.</p>
+        </div>
+        <div class="weight-card">
+          <div class="weight-no">5</div>
+          <h3>Complex</h3>
+          <p>SaaS, Agency, Master Agreement, Outsourcing chiến lược, hợp đồng đa bên.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>5. New Template, Major Update và Minor Update</h2>
+      <div class="flow">
+        <div class="flow-card major">
+          <h3>New Template</h3>
+          <p><span class="yes">Có tính KPI.</span></p>
+          <p>Template mới được cập nhật vào Template Library trên Legal Confluence.</p>
+        </div>
+
+        <div class="flow-card major">
+          <h3>Major Update</h3>
+          <p><span class="yes">Có thể tính như tạo template mới.</span></p>
+          <p>Áp dụng khi cập nhật đáng kể cấu trúc hoặc nội dung pháp lý trọng yếu. Owner có thể chuyển sang người thực hiện update.</p>
+        </div>
+
+        <div class="flow-card minor">
+          <h3>Minor Update</h3>
+          <p><span class="no">Không tính KPI.</span></p>
+          <p>Sửa chính tả, format, numbering, wording nhỏ, typo hoặc trình bày không được ghi nhận điểm KPI riêng.</p>
+        </div>
+      </div>
+
+      <div class="note">
+        <b>Làm rõ về Minor Update:</b>
+        Minor Update không làm phát sinh Weight mới, không làm đổi Owner, không được tính như New Template hoặc Major Update. Các chỉnh sửa nhỏ như sửa lỗi chính tả, căn lề, font chữ, định dạng bảng, đánh số điều khoản, sửa typo, chuẩn hóa cách viết, hoặc chỉnh câu chữ không làm thay đổi ý nghĩa pháp lý chỉ được xem là công việc bảo trì thông thường.
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Loại thay đổi</th>
+            <th>Ví dụ</th>
+            <th>Có tính KPI?</th>
+            <th>Ghi chú</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>Minor Update</b></td>
+            <td>Sửa chính tả, format, spacing, typo, numbering, cập nhật layout.</td>
+            <td><span class="no">Không</span></td>
+            <td>Không đổi Owner, không phát sinh điểm riêng.</td>
+          </tr>
+          <tr>
+            <td><b>Minor Legal Update</b></td>
+            <td>Cập nhật căn cứ pháp lý nhỏ, sửa tên văn bản luật, làm rõ wording nhưng không đổi cấu trúc hoặc risk allocation.</td>
+            <td><span class="no">Không</span></td>
+            <td>Được xem là bảo trì template.</td>
+          </tr>
+          <tr>
+            <td><b>Major Update</b></td>
+            <td>Tái cấu trúc template, bổ sung nhóm điều khoản trọng yếu, thay đổi cơ chế trách nhiệm/bồi thường/chấm dứt/dữ liệu cá nhân.</td>
+            <td><span class="yes">Có</span></td>
+            <td>Legal Manager có thể ghi nhận Owner mới từ version cập nhật.</td>
+          </tr>
+          <tr>
+            <td><b>New Template</b></td>
+            <td>Xây dựng template mới từ đầu theo nhu cầu business.</td>
+            <td><span class="yes">Có</span></td>
+            <td>Owner là người được Legal Manager xác nhận.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="section">
+      <h2>6. Ownership</h2>
+      <p>
+        Mỗi template chỉ có <b>01 Owner tại một thời điểm</b>. Owner là người được ghi nhận điểm KPI từ các lần sử dụng template đó.
+      </p>
+      <ul>
+        <li>Khi tạo template mới, Owner là người phụ trách card Support tạo template.</li>
+        <li>Khi có Major Update, Owner sẽ chuyển sang người thực hiện Major Update tương ứng.</li>
+        <li>Minor Update không làm thay đổi Owner.</li>
+        <li>Trường hợp nhiều người cùng tham gia, Legal Manager quyết định Owner chính để giữ hệ thống đơn giản.</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>7. Quality Penalty</h2>
+      <p>
+        Template bị trừ <b>5 điểm/lỗi</b> nếu phát hiện có lỗi ảnh hưởng đến chất lượng pháp lý.
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Loại lỗi</th>
+            <th>Có bị trừ điểm?</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Sai căn cứ pháp lý, sai văn bản luật, sai điều khoản viện dẫn.</td>
+            <td><span class="yes">Có</span></td>
+          </tr>
+          <tr>
+            <td>Sai nội dung pháp lý, sai ý nghĩa điều khoản, tạo rủi ro pháp lý rõ ràng.</td>
+            <td><span class="yes">Có</span></td>
+          </tr>
+          <tr>
+            <td>Lỗi chính tả, format, font, spacing thông thường.</td>
+            <td><span class="no">Không</span>, trừ khi ảnh hưởng đáng kể đến chất lượng tài liệu.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="section">
+      <h2>8. Ví dụ tính điểm</h2>
+      <div class="example">
+        <h3>Ví dụ 1 — Template SaaS</h3>
+        <p>Template SaaS được cập nhật trên Legal Confluence. Support Card do Bình phụ trách.</p>
+        <p>Trong quý có 12 Jira issue loại Locked Template / C-Contract template link tới Support Card đó. Weight = 5. Không có penalty.</p>
+        <p><b>KPI = 5 × 12 = 60 điểm.</b></p>
+      </div>
+
+      <div class="example">
+        <h3>Ví dụ 2 — Major Update</h3>
+        <p>Uyên update lớn template Agency Agreement, bổ sung lại nhóm điều khoản về trách nhiệm, thanh toán, chấm dứt và xử lý dữ liệu. Bản mới được cập nhật lên Legal Confluence.</p>
+        <p>Legal Manager xác nhận đây là Major Update và Owner chuyển sang Uyên từ version mới. Các usage phát sinh từ Jira issue link tới Support Card update này sẽ được tính cho Uyên.</p>
+      </div>
+
+      <div class="example">
+        <h3>Ví dụ 3 — Minor Update</h3>
+        <p>Member sửa chính tả, format, numbering và typo trong NDA template.</p>
+        <p><b>Không phát sinh KPI riêng.</b> Owner của template không thay đổi.</p>
+      </div>
+    </section>
+
+
+    <section class="section">
+      <h2>9. Liên kết với KPI chung của phòng</h2>
+      <p>
+        KPI Template của từng member được điều chỉnh theo kết quả KPI chung của phòng để bảo đảm mục tiêu cá nhân đi cùng mục tiêu tập thể. 
+      </p>
+
+      <div class="formula">
+        <span>Final Member Score</span>
+        <span>=</span>
+        <span class="pill blue">Raw Member Score</span>
+        <span>×</span>
+        <span class="pill green">Team KPI Multiplier</span>
+      </div>
+
+      <p>
+        <b>Raw Member Score</b> là điểm tính theo công thức Weight × Usage Count − Quality Penalty. <b>Team KPI Multiplier</b> được xác định theo mức KPI chung của phòng.
+      </p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Tỷ lệ Hợp đồng ký không cần Legal review / Tổng Hợp đồng đã ký</th>
+            <th>Mức KPI phòng</th>
+            <th>Điểm KPI phòng</th>
+            <th>Team KPI Multiplier</th>
+            <th>Cách hiểu</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>&lt;30%</b></td>
+            <td>Mức 1</td>
+            <td>1/5</td>
+            <td><b>20%</b></td>
+            <td>Phòng không đạt adoption, member chỉ được ghi nhận tối đa 20% điểm.</td>
+          </tr>
+          <tr>
+            <td><b>30% - &lt;45%</b></td>
+            <td>Mức 2</td>
+            <td>2/5</td>
+            <td><b>40%</b></td>
+            <td>Có sử dụng template nhưng còn thấp, điểm cá nhân bị giảm đáng kể.</td>
+          </tr>
+          <tr>
+            <td><b>45% - &lt;60%</b></td>
+            <td>Mức 3</td>
+            <td>3/5</td>
+            <td><b>60%</b></td>
+            <td>Mức trung bình, member được ghi nhận 60% điểm thực tế.</td>
+          </tr>
+          <tr>
+            <td><b>60% - &lt;75%</b></td>
+            <td>Mức 4</td>
+            <td>4/5</td>
+            <td><b>80%</b></td>
+            <td>Phòng đạt khá tốt, member được ghi nhận 80% điểm thực tế.</td>
+          </tr>
+          <tr>
+            <td><b>≥75%</b></td>
+            <td>Mức 5</td>
+            <td>5/5</td>
+            <td><b>100%</b></td>
+            <td>Phòng đạt mục tiêu cao, member được hưởng toàn bộ điểm thực tế.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      
+
+      <div class="example">
+        <h3>Ví dụ 1 — KPI phòng ở Mức 1</h3>
+        <p>KPI phòng đạt 25%, tương ứng Mức 1 và Team KPI Multiplier = 20%.</p>
+        <p>Member X có Raw Member Score = 100 điểm.</p>
+        <p><b>Final Member Score = 100 × 20% = 20 điểm.</b></p>
+      </div>
+
+      <div class="example">
+        <h3>Ví dụ 2 — KPI phòng ở Mức 3</h3>
+        <p>KPI phòng đạt 52%, tương ứng Mức 3 và Team KPI Multiplier = 60%.</p>
+        <p>Member X có Raw Member Score = 100 điểm.</p>
+        <p><b>Final Member Score = 100 × 60% = 60 điểm.</b></p>
+      </div>
+
+      <div class="example">
+        <h3>Ví dụ 3 — KPI phòng ở Mức 5</h3>
+        <p>KPI phòng đạt 78%, tương ứng Mức 5 và Team KPI Multiplier = 100%.</p>
+        <p>Member X có Raw Member Score = 100 điểm.</p>
+        <p><b>Final Member Score = 100 × 100% = 100 điểm.</b></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>10. Quyền điều chỉnh</h2>
+      <p>
+        Quy trình sẽ được điều chỉnh hoặc thay thế phương pháp đo lường KPI Template trong tương lai nếu số lượng hợp đồng phát sinh không còn đủ để phản ánh chính xác giá trị đóng góp của Template Library.
+      </p>
+    </section>
+
+    <div class="footer">
+      Legal Template KPI Policy 
+    </div>
+  </main>
+</body>
+</html>
